@@ -1,5 +1,31 @@
 # Release notes
 
+## [AgentTick 2.1.0](https://github.com/qingtan-labs/AgentReadout/releases/tag/v2.1.0)
+
+[Download for Mac · DMG](https://github.com/qingtan-labs/AgentReadout/releases/download/v2.1.0/AgentTick-2.1.0-Universal.dmg) · [ZIP](https://github.com/qingtan-labs/AgentReadout/releases/download/v2.1.0/AgentTick-2.1.0-Universal.zip) · [SHA-256](https://github.com/qingtan-labs/AgentReadout/releases/download/v2.1.0/SHA256SUMS)
+
+AgentReadout 现已更名为 **AgentTick**。本版支持 macOS 12 及以上的 Apple 芯片和 Intel Mac，原生桌面组件需要 macOS 14 及以上。主程序与组件的构建号均为 73。
+
+- 在菜单栏勾选 Codex、Claude 和 Antigravity，任选一到三个服务并排显示。剩余额度组件可以跟随同一选择。
+- 支持通过已登录的 Antigravity CLI 查看各模型组的剩余额度、重置时间、24 小时趋势和低额度提醒。
+- 下拉菜单和组件优先使用本机客户端图标。新增环形与进度条切换，改善小尺寸文字、每日 Token 日期与组件刷新。
+- Claude 读取本机桌面缓存，也可在「设置 → 服务 → Claude → 管理」接入 Claude Code 状态栏。旧额度默认展示三个月，可自定义期限。
+
+首次安装请打开 DMG，将 AgentTick 拖入「应用程序」。已安装 AgentReadout 的用户建议在原应用内检查更新，保留已有安装和设置。安装包采用临时签名，尚未经过 Apple 公证。请核对下载来源和 SHA-256，首次打开时 macOS 可能提示安全确认。
+
+### English
+
+AgentReadout is now **AgentTick**. This Universal release runs on Apple silicon and Intel Macs with macOS 12 or later. Native widgets require macOS 14 or later. The app and widget both use build 73.
+
+- Show any combination of Codex, Claude and Antigravity in the menu bar. The quota widget can follow your selection.
+- Get Antigravity quota and reset times by model group through the signed-in CLI, with optional 24-hour trends and low-quota alerts.
+- Use local client icons, choose rings or bars, and see clearer reset times and dates on compact widgets. Quota and Daily Tokens refresh independently.
+- Read Claude quota from local Desktop data or connect the optional Claude Code status line in Settings → Services → Claude → Manage. Cached quotas remain visible for three months by default, with adjustable retention.
+
+For a new installation, open the DMG and drag AgentTick into Applications. If you already use AgentReadout, update from the app to keep your existing installation and settings. The downloads use ad-hoc signing and have not been notarized by Apple. Verify the source and checksum before opening. macOS may prompt for confirmation.
+
+[Privacy](https://github.com/qingtan-labs/AgentReadout/blob/v2.1.0/PRIVACY.md) · [Changelog](https://github.com/qingtan-labs/AgentReadout/blob/v2.1.0/CHANGELOG.md) · [Third-party notices](https://github.com/qingtan-labs/AgentReadout/blob/v2.1.0/NOTICE.md)
+
 ## [AgentReadout 2.0.2](https://github.com/qingtan-labs/AgentReadout/releases/tag/v2.0.2)
 
 Daily Token widgets now use their own refresh schedule and advance the seven-day chart at midnight. Quota updates no longer consume the Daily Token refresh budget. This release also recognizes the Codex CLI bundled inside newer ChatGPT installations.

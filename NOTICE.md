@@ -4,7 +4,9 @@ This page covers the distributed macOS application and its accompanying document
 
 The application is an independent utility by qingtan-labs. Codex and ChatGPT are products of OpenAI, Claude is a product of Anthropic, and Antigravity and Gemini are products of Google. Apple, macOS and WidgetKit identify the target platform and frameworks. Product names and marks belong to their respective owners.
 
-## AgentReadout 2.0.2
+AgentTick uses its own app icon. The app can display service icons from applications installed on your Mac. Website examples use sample data. [Website third-party licenses](https://qingtan-labs.github.io/AgentReadout/third-party-licenses.txt).
+
+## AgentTick 2.1.0
 
 MIT License
 
