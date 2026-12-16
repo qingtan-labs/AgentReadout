@@ -4,7 +4,7 @@ This page covers the distributed macOS application and its accompanying document
 
 The application is an independent utility by qingtan-labs. Codex and ChatGPT are products of OpenAI, Claude is a product of Anthropic, and Antigravity and Gemini are products of Google. Apple, macOS and WidgetKit identify the target platform and frameworks. Product names and marks belong to their respective owners.
 
-## Gauge for Codex 1.0.1
+## AgentReadout 2.0.0
 
 MIT License
 

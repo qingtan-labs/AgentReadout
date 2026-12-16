@@ -1,6 +1,6 @@
-# Gauge for Codex 1.0.1
+# AgentReadout 2.0.0
 
-[DMG](https://github.com/qingtan-labs/AgentReadout/releases/download/v1.0.1/Gauge-for-Codex-1.0.1-Universal.dmg) · [ZIP](https://github.com/qingtan-labs/AgentReadout/releases/download/v1.0.1/Gauge-for-Codex-1.0.1-Universal.zip) · [SHA-256](https://github.com/qingtan-labs/AgentReadout/releases/download/v1.0.1/SHA256SUMS)
+[DMG](https://github.com/qingtan-labs/AgentReadout/releases/download/v2.0.0/AgentReadout-2.0.0-Universal.dmg) · [ZIP](https://github.com/qingtan-labs/AgentReadout/releases/download/v2.0.0/AgentReadout-2.0.0-Universal.zip) · [SHA-256](https://github.com/qingtan-labs/AgentReadout/releases/download/v2.0.0/SHA256SUMS)
 
 [Release notes](CHANGELOG.md) · [Privacy](PRIVACY.md) · [Notices](NOTICE.md)
 
