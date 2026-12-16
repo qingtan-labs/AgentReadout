@@ -1,5 +1,13 @@
 # Release notes
 
+## [AgentReadout 2.0.2](https://github.com/qingtan-labs/AgentReadout/releases/tag/v2.0.2)
+
+Daily Token widgets now use their own refresh schedule and advance the seven-day chart at midnight. Quota updates no longer consume the Daily Token refresh budget. This release also recognizes the Codex CLI bundled inside newer ChatGPT installations.
+
+The upgrade preserves settings, widget identifiers and usage data.
+
+The app, native widget, and optional launcher use build 38. AgentReadout is an independent third-party utility, not affiliated with or endorsed by OpenAI or Anthropic.
+
 ## [AgentReadout 2.0.1](https://github.com/qingtan-labs/AgentReadout/releases/tag/v2.0.1)
 
 This update restores the relative reset countdown in the menu for both Codex and Claude. Progress-bar cards show the time remaining alongside the reset date; ring cards prioritize the countdown within their smaller layout. Unknown or elapsed reset times are not guessed, and the full timestamp remains available on hover.
