@@ -1,8 +1,28 @@
-# Release notes
+# Changelog
 
-## [AgentTick 2.1.0](https://github.com/qingtan-labs/AgentReadout/releases/tag/v2.1.0)
+## [AgentTick 2.1.1](https://github.com/qingtan-labs/AgentTick/releases/tag/v2.1.1)
 
-[Download for Mac · DMG](https://github.com/qingtan-labs/AgentReadout/releases/download/v2.1.0/AgentTick-2.1.0-Universal.dmg) · [ZIP](https://github.com/qingtan-labs/AgentReadout/releases/download/v2.1.0/AgentTick-2.1.0-Universal.zip) · [SHA-256](https://github.com/qingtan-labs/AgentReadout/releases/download/v2.1.0/SHA256SUMS)
+[下载通用版 DMG](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.1/AgentTick-2.1.1-Universal.dmg) · [ZIP](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.1/AgentTick-2.1.1-Universal.zip) · [SHA-256](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.1/SHA256SUMS)
+
+**从 2.1.0 或更早版本升级，请手动下载一次。** 退出菜单栏中的应用，打开 DMG，用 AgentTick 替换原来的应用。若旧应用仍叫 AgentReadout，请只保留一份应用。原有设置会保留。
+
+本版修复 GitHub 仓库更名后应用内检查更新失败的问题。安装 2.1.1 后，可以继续在「设置 → 更新与关于」中检查更新。下载前会核对仓库、版本标签和文件名，安装前会校验 SHA-256、应用标识、版本和签名完整性。
+
+构建 74 支持 macOS 12 及以上的 Apple 芯片和 Intel Mac。原生桌面组件需要 macOS 14 或更高版本。应用采用临时签名，未经 Apple 公证，首次打开前请核对下载来源和校验值。
+
+### English
+
+**Upgrading from 2.1.0 or earlier requires one manual download.** Quit the menu bar app, open the DMG and replace the existing app. If your old copy is named AgentReadout, keep just one installation. Your preferences carry over.
+
+This release fixes in-app update checks after the GitHub repository rename. Once you install 2.1.1, you can check for updates in Settings again. The updater verifies the repository, tag and filename before downloading, then checks SHA-256, the bundle identifier, version and code-signing integrity before installation.
+
+Build 74 runs on Apple silicon and Intel Macs with macOS 12 or later. Native widgets require macOS 14 or later. The build is ad-hoc signed and has not been notarized by Apple. Verify the source and checksum before opening.
+
+[Privacy](https://github.com/qingtan-labs/AgentTick/blob/v2.1.1/PRIVACY.md) · [Notices](https://github.com/qingtan-labs/AgentTick/blob/v2.1.1/NOTICE.md) · [All releases](https://github.com/qingtan-labs/AgentTick/releases)
+
+## [AgentTick 2.1.0](https://github.com/qingtan-labs/AgentTick/releases/tag/v2.1.0)
+
+[Download for Mac · DMG](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.0/AgentTick-2.1.0-Universal.dmg) · [ZIP](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.0/AgentTick-2.1.0-Universal.zip) · [SHA-256](https://github.com/qingtan-labs/AgentTick/releases/download/v2.1.0/SHA256SUMS)
 
 AgentReadout 现已更名为 **AgentTick**。本版支持 macOS 12 及以上的 Apple 芯片和 Intel Mac，原生桌面组件需要 macOS 14 及以上。主程序与组件的构建号均为 73。
 
@@ -11,7 +31,7 @@ AgentReadout 现已更名为 **AgentTick**。本版支持 macOS 12 及以上的 
 - 下拉菜单和组件优先使用本机客户端图标。新增环形与进度条切换，改善小尺寸文字、每日 Token 日期与组件刷新。
 - Claude 读取本机桌面缓存，也可在「设置 → 服务 → Claude → 管理」接入 Claude Code 状态栏。旧额度默认展示三个月，可自定义期限。
 
-首次安装请打开 DMG，将 AgentTick 拖入「应用程序」。已安装 AgentReadout 的用户建议在原应用内检查更新，保留已有安装和设置。安装包采用临时签名，尚未经过 Apple 公证。请核对下载来源和 SHA-256，首次打开时 macOS 可能提示安全确认。
+首次安装请打开 DMG，将 AgentTick 拖入「应用程序」。从旧版升级时，请先退出应用，再用下载包替换原有安装，保留设置。安装包采用临时签名，尚未经过 Apple 公证。请核对下载来源和 SHA-256，首次打开时 macOS 可能提示安全确认。
 
 ### English
 
@@ -22,11 +42,11 @@ AgentReadout is now **AgentTick**. This Universal release runs on Apple silicon 
 - Use local client icons, choose rings or bars, and see clearer reset times and dates on compact widgets. Quota and Daily Tokens refresh independently.
 - Read Claude quota from local Desktop data or connect the optional Claude Code status line in Settings → Services → Claude → Manage. Cached quotas remain visible for three months by default, with adjustable retention.
 
-For a new installation, open the DMG and drag AgentTick into Applications. If you already use AgentReadout, update from the app to keep your existing installation and settings. The downloads use ad-hoc signing and have not been notarized by Apple. Verify the source and checksum before opening. macOS may prompt for confirmation.
+For a new installation, open the DMG and drag AgentTick into Applications. To upgrade from an older version, quit it and replace your existing installation. Settings are preserved. The downloads use ad-hoc signing and have not been notarized by Apple. Verify the source and checksum before opening. macOS may prompt for confirmation.
 
-[Privacy](https://github.com/qingtan-labs/AgentReadout/blob/v2.1.0/PRIVACY.md) · [Changelog](https://github.com/qingtan-labs/AgentReadout/blob/v2.1.0/CHANGELOG.md) · [Third-party notices](https://github.com/qingtan-labs/AgentReadout/blob/v2.1.0/NOTICE.md)
+[Privacy](https://github.com/qingtan-labs/AgentTick/blob/v2.1.0/PRIVACY.md) · [Changelog](https://github.com/qingtan-labs/AgentTick/blob/v2.1.0/CHANGELOG.md) · [Third-party notices](https://github.com/qingtan-labs/AgentTick/blob/v2.1.0/NOTICE.md)
 
-## [AgentReadout 2.0.2](https://github.com/qingtan-labs/AgentReadout/releases/tag/v2.0.2)
+## [AgentReadout 2.0.2](https://github.com/qingtan-labs/AgentTick/releases/tag/v2.0.2)
 
 Daily Token widgets now use their own refresh schedule and advance the seven-day chart at midnight. Quota updates no longer consume the Daily Token refresh budget. This release also recognizes the Codex CLI bundled inside newer ChatGPT installations.
 
@@ -34,7 +54,7 @@ The upgrade preserves settings, widget identifiers and usage data.
 
 The app, native widget, and optional launcher use build 38. AgentReadout is an independent third-party utility, not affiliated with or endorsed by OpenAI or Anthropic.
 
-## [AgentReadout 2.0.1](https://github.com/qingtan-labs/AgentReadout/releases/tag/v2.0.1)
+## [AgentReadout 2.0.1](https://github.com/qingtan-labs/AgentTick/releases/tag/v2.0.1)
 
 This update restores the relative reset countdown in the menu for both Codex and Claude. Progress-bar cards show the time remaining alongside the reset date; ring cards prioritize the countdown within their smaller layout. Unknown or elapsed reset times are not guessed, and the full timestamp remains available on hover.
 
@@ -42,7 +62,7 @@ The app, widget, and optional launcher use build 36. Existing settings and widge
 
 AgentReadout is an independent third-party utility, not affiliated with or endorsed by OpenAI or Anthropic.
 
-## [AgentReadout 2.0.0](https://github.com/qingtan-labs/AgentReadout/releases/tag/v2.0.0)
+## [AgentReadout 2.0.0](https://github.com/qingtan-labs/AgentTick/releases/tag/v2.0.0)
 
 Gauge for Codex is now **AgentReadout**: one native macOS view for Codex and Claude quota, daily Token activity, and desktop widgets.
 
@@ -64,7 +84,7 @@ The release is ad-hoc signed and **not Apple notarized**. Verify the SHA-256 che
 
 AgentReadout is an independent third-party utility, not affiliated with or endorsed by OpenAI or Anthropic.
 
-## [Gauge for Codex 1.0.1](https://github.com/qingtan-labs/AgentReadout/releases/tag/v1.0.1)
+## [Gauge for Codex 1.0.1](https://github.com/qingtan-labs/AgentTick/releases/tag/v1.0.1)
 
 This release adds a native macOS desktop quota widget and in-app update checks.
 
@@ -95,7 +115,7 @@ This consolidated package is version 1.0.1 (build 8). If you installed any earli
 
 Public builds are ad-hoc signed and are not Apple-notarized. After dragging the app to Applications, Control-click it and choose **Open** on first launch. Do not disable Gatekeeper.
 
-## [Gauge for Codex 1.0.0](https://github.com/qingtan-labs/AgentReadout/releases/tag/v1.0.0)
+## [Gauge for Codex 1.0.0](https://github.com/qingtan-labs/AgentTick/releases/tag/v1.0.0)
 
 The first public release of Gauge for Codex.
 

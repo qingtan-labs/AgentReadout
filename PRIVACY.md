@@ -1,6 +1,6 @@
 # Privacy
 
-This notice covers AgentTick 2.1.0. The previous release, AgentReadout 2.0.2, has a [separate privacy notice](https://github.com/qingtan-labs/AgentReadout/blob/v2.0.2/PRIVACY.md).
+This notice covers AgentTick 2.1.1. The previous release, AgentTick 2.1.0, has a [separate privacy notice](https://github.com/qingtan-labs/AgentTick/blob/v2.1.0/PRIVACY.md).
 
 ## Data the app reads
 
@@ -43,7 +43,7 @@ AgentTick does not collect prompts or conversation history, look up subscription
 
 ## Network behavior
 
-Scheduled update checks contact the public GitHub Releases API for `qingtan-labs/AgentReadout` at most once a day. You can also check on demand. When the release includes `update.json`, the check reads it to compare the build number as well as the version. Choosing Install downloads the release archive and `SHA256SUMS`. AgentTick verifies the published SHA-256, bundle identity, version and code-signing integrity before replacement. You can turn scheduled checks off in Settings.
+Scheduled update checks contact the public GitHub Releases API for `qingtan-labs/AgentTick` at most once a day. You can also check on demand. When the release includes `update.json`, the check reads it to compare the build number as well as the version. Choosing Install downloads the release archive and `SHA256SUMS`. AgentTick verifies the published SHA-256, bundle identity, version and code-signing integrity before replacement. You can turn scheduled checks off in Settings.
 
 On macOS 14+, native widgets ask the running menu-bar app for normalized data over `127.0.0.1:38429`. The server listens only on the local loopback interface and serves quota percentages, window durations, reset timestamps, last-update time, recognized membership labels, the latest seven Codex daily Token aggregates and the five numeric official summary metrics. It does not serve credentials, account identifiers, email addresses, prompts, conversation content, or raw Codex responses. Other programs running under the same Mac may reach this local endpoint, so these quota and Token aggregates should not be treated as secret data.
 
@@ -55,4 +55,9 @@ AgentTick reads Claude quota entirely on the Mac. Claude Desktop records usage a
 
 ## Manual values and removal
 
-Manual quota values stay in the same local UserDefaults domain. Uninstalling the application does not automatically erase preferences. Preferences can be removed separately through macOS.
+Manual quota values stay in the same local UserDefaults domain. Uninstalling the application does not automatically erase preferences. Remove them separately with:
+
+```bash
+defaults delete com.qingtanlabs.gaugeforcodex
+defaults delete group.com.qingtanlabs.gaugeforcodex
+```
